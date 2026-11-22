@@ -582,3 +582,5 @@ Known gaps: building approach (entrance steps, parking) is not checked yet; LA h
   in the same pull request.
 
 Imagery © Vexcel Imaging US, Inc. · Map data © OpenStreetMap contributors · 3D content © Matterport · Building data © CoStar Group.
+
+#update
